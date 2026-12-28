@@ -1,0 +1,8 @@
+*.o
+*.d
+*.asm
+*.sym
+*.img
+kernel/kernel
+.DS_Store
+Thumbs.db
