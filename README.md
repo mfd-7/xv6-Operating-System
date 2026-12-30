@@ -9,7 +9,7 @@ Only the patch files and modified or added kernel/user sources are tracked here 
 ```text
 xv6-Operating-System/
 ├── Project/
-│   ├── Project_Sec_15_Group_10.patch   # Process monitoring patch for upstream xv6
+│   ├── process_monitoring.patch        # Process monitoring patch for upstream xv6
 │   └── src/                            # Modified kernel files and new user programs
 └── Assignment/
     ├── lottery.patch                   # Lottery scheduler patch for upstream xv6
@@ -18,7 +18,7 @@ xv6-Operating-System/
 
 ## 1. Project — Process Monitoring System Calls
 
-Group project (`CSE321 Section 15, Group 10`) adding process inspection and monitoring system calls along with user-space utilities and a test workload.
+Custom process inspection and monitoring system calls along with user-space utilities and a test workload.
 
 | System Call | Number | User Command | Description |
 | :--- | :--- | :--- | :--- |
@@ -49,7 +49,7 @@ cd xv6-riscv
 git checkout fa2ddcb7ca87a77af579380a6eafd5aff163b44f
 
 # Apply the Process Monitoring project patch
-git apply /path/to/Project/Project_Sec_15_Group_10.patch
+git apply /path/to/Project/process_monitoring.patch
 
 # OR on a clean checkout, apply the Lottery Scheduler assignment patch
 git apply /path/to/Assignment/lottery.patch
